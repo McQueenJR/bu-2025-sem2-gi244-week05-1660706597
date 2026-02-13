@@ -19,7 +19,7 @@ public class WaveSpawnManager : MonoBehaviour
             {
                 waveController.ChangeWave(waves[currentWave]);
             }
-           
+
         }
 
     }

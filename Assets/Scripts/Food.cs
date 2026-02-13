@@ -18,6 +18,6 @@ public class Food : MonoBehaviour
             health.TakeDamage(attackPoint);
         }
         Destroy(gameObject);
-        
+
     }
 }
